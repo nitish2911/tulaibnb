@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sahyadri Aranya — Farmstay & BnB</title>
+  <meta name="description" content="Sahyadri Aranya — a peaceful farmhouse BnB nestled in the foothills of the Sahyadris, surrounded by jungle and farm fields, just 7 km from the national highway." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=60') center/cover no-repeat;
+      height: 80vh;
+      position: relative;
+      color: white;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.45);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      top: 50%;
+      transform: translateY(-50%);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-success" href="#">Sahyadri Aranya</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero d-flex align-items-center justify-content-center text-center">
+    <div class="hero-content container">
+      <h1 class="display-4 fw-bold">Welcome to Sahyadri Aranya</h1>
+      <p class="lead">A tranquil farmhouse BnB nestled in the foothills of the Sahyadris — surrounded by jungle and farm fields, just 7 km from the national highway.</p>
+      <a href="#about" class="btn btn-success btn-lg mt-3">Explore More</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60" class="img-fluid rounded shadow" alt="Farmhouse view">
+        </div>
+        <div class="col-md-6 mt-4 mt-md-0">
+          <h2 class="fw-bold">About Sahyadri Aranya</h2>
+          <p class="text-muted">Sahyadri Aranya is a serene farmstay where nature meets comfort. Wake up to birdsong, breathe fresh air, and unwind amidst lush greenery. Enjoy home-cooked meals with ingredients sourced straight from our farm.</p>
+          <ul class="list-unstyled">
+            <li>🌿 Surrounded by jungle & farms</li>
+            <li>🚗 Just 7 km from the National Highway</li>
+            <li>🍳 Farm-fresh breakfasts</li>
+            <li>🌌 Perfect for nature walks & stargazing</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Gallery</h2>
+      <div class="row g-3">
+        <div class="col-md-4"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=60" class="img-fluid rounded shadow" alt="Nature"></div>
+        <div class="col-md-4"><img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=60" class="img-fluid rounded shadow" alt="Fields"></div>
+        <div class="col-md-4"><img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=800&q=60" class="img-fluid rounded shadow" alt="Cottage"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-3">Contact Us</h2>
+      <p class="text-muted">For bookings or inquiries, reach out to us at:</p>
+      <p class="fs-5">📧 <a href="mailto:bookings@sahyadriaranya.com" class="text-success text-decoration-none">bookings@sahyadriaranya.com</a></p>
+      <p>📍 Nestled in the foothills of the Sahyadris, 7 km from the National Highway</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">&copy; 2025 Sahyadri Aranya. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
